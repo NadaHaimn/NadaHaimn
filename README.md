@@ -45,6 +45,7 @@ Try my deployed Machine Learning & Deep Learning apps directly in your browser:
 
 | Project | Domain | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **Arabic Sign-to-Text (ArSL)** | Computer Vision | MediaPipe, TensorFlow/Keras, Gradio | [![Live Demo](https://img.shields.io/badge/HF_Space-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/NadaHaimn/arabic-sign-to-text) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NadaHaimn/sign-to-text) |
 | **IEEE Beni Suef AI Chatbot** | GenAI / Chatbot | Knowledge-Base QA, Hugging Face Spaces | [![Live Demo](https://img.shields.io/badge/HF_Space-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/yousefkoriem/ieee-ai-chatbot) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NadaHaimn/IEEE-AI-Chatbot) |
 | **LLM Prompt Template Validator** | GenAI / Tooling | Custom Lexer & Parser, Streamlit, Tkinter | [![Live Demo](https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=streamlit&logoColor=white)](https://llm-prompt-template-validator-4cgm56tledcixd64t2cejw.streamlit.app/) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NadaHaimn/LLM-prompt-template-validator) |
 | **Brain Tumor Classification** | Computer Vision | Deep Learning, CNN, Streamlit | [![Live Demo](https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=streamlit&logoColor=white)](https://brain-tumor-classification-n6sw9gzc2qzhipwlvuw2vt.streamlit.app/) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NadaHaimn/Brain-tumor-classification) |
@@ -57,7 +58,7 @@ Try my deployed Machine Learning & Deep Learning apps directly in your browser:
 
 #### Highlighted AI & Engineering Repositories
 - 📚 **[RAG-application](https://github.com/NadaHaimn/RAG-application)** — Retrieval-Augmented Generation pipeline for educational platforms grounded in uploaded study materials (Gemini & Cohere).
-- 🤟 **[sign-to-text](https://github.com/NadaHaimn/sign-to-text)** & **[Arsl-ASTGCN](https://github.com/NadaHaimn/Arsl-ASTGCN)** — Arabic Sign Language video recognition using FastAPI, Keras, and AST-GCN.
+- 🤟 **[Arsl-ASTGCN](https://github.com/NadaHaimn/Arsl-ASTGCN)** — Arabic Sign Language recognition research using Attention-based Spatial-Temporal Graph Convolutional Networks (AST-GCN).
 - 🖨️ **[injekt_troubleshooter_app](https://github.com/NadaHaimn/injekt_troubleshooter_app)** — AI-powered inkjet print fault diagnostics using Transfer Learning.
 - ⚡ **[Fastapi-social-media-app](https://github.com/NadaHaimn/Fastapi-social-media-app)** — RESTful social media backend built with FastAPI, authentication, CRUD, and voting.
 
