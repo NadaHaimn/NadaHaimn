@@ -101,13 +101,13 @@ me.say_hi()
 
 <p align="center">
   <a href="https://github.com/NadaHaimn">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=NadaHaimn&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NadaHaimn&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NadaHaimn&theme=tokyonight" alt="GitHub Stats" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NadaHaimn&theme=tokyonight" alt="Top Languages" />
   </a>
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=NadaHaimn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=NadaHaimn&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
