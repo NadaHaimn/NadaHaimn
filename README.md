@@ -45,16 +45,18 @@ Try my deployed Machine Learning & Deep Learning apps directly in your browser:
 
 | Project | Domain | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **LLM Prompt Template Validator** | GenAI / Tooling | Custom Lexer & Parser, Streamlit, Tkinter | [![Live Demo](https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=streamlit&logoColor=white)](https://llm-prompt-template-validator-4cgm56tledcixd64t2cejw.streamlit.app/) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NadaHaimn/LLM-prompt-template-validator) |
 | **Brain Tumor Classification** | Computer Vision | Deep Learning, CNN, Streamlit | [![Live Demo](https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=streamlit&logoColor=white)](https://brain-tumor-classification-n6sw9gzc2qzhipwlvuw2vt.streamlit.app/) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NadaHaimn/Brain-tumor-classification) |
 | **Movie Recommendation System** | NLP / RecSys | TF-IDF, Cosine Similarity, Streamlit | [![Live Demo](https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=streamlit&logoColor=white)](https://movie-recommendation-system-cmqvvjku3p3fqfscvmwgaa.streamlit.app/) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NadaHaimn/Movie-recommendation-system) |
 | **Telco Customer Churn Prediction** | Machine Learning | Random Forest, XGBoost, Streamlit | [![Live Demo](https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=streamlit&logoColor=white)](https://churn-prediction-pfwxf75twhyujfnaeopbqh.streamlit.app/) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NadaHaimn/churn-prediction) |
 | **Diabetes Prediction** | Healthcare ML | Logistic Regression, Scikit-learn, Streamlit | [![Live Demo](https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=streamlit&logoColor=white)](https://diabetes-prediction-ij2qs6ngm98slppvqgxc2j.streamlit.app/) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NadaHaimn/Diabetes-prediction) |
+| **Wuzzuf Job Listings Scraper** | Web Scraping / Data | BeautifulSoup, Requests, Streamlit | [![Live Demo](https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=streamlit&logoColor=white)](https://wuzzuf-web-scraping-vankoe2pqnsywrcqh8ypt9.streamlit.app/) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NadaHaimn/Wuzzuf-web-scraping) |
 
 #### Highlighted AI & Engineering Repositories
 - 📚 **[RAG-application](https://github.com/NadaHaimn/RAG-application)** — Retrieval-Augmented Generation pipeline for educational platforms grounded in uploaded study materials (Gemini & Cohere).
 - 🤟 **[sign-to-text](https://github.com/NadaHaimn/sign-to-text)** & **[Arsl-ASTGCN](https://github.com/NadaHaimn/Arsl-ASTGCN)** — Arabic Sign Language video recognition using FastAPI, Keras, and AST-GCN.
 - 🖨️ **[injekt_troubleshooter_app](https://github.com/NadaHaimn/injekt_troubleshooter_app)** — AI-powered inkjet print fault diagnostics using Transfer Learning.
-- ✅ **[LLM-prompet-templete-validator](https://github.com/NadaHaimn/LLM-prompet-templete-validator)** — Lightweight Python parser & validator for generative LLM prompt templates.
+- 🧬 **[Genetic_Algorithm](https://github.com/NadaHaimn/Genetic_Algorithm)** — Interactive 10-algorithm Genetic Algorithm & optimization visualization suite.
 
 > 👉 See all **26+ projects** with category filters at **[nadahaimn.github.io](https://nadahaimn.github.io/)**
 
